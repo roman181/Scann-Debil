@@ -1,0 +1,38 @@
+[
+  {
+    "id": "card-001",
+    "name": "Ignis Drachenfürst",
+    "set": "Eldoria Erwachen #024/150",
+    "condition": "NM",
+    "quantity": 1,
+    "estimated_value_eur": 42.5,
+    "cost_basis_eur": 30.0,
+    "trend_3m_pct": 12.0,
+    "estimated_profit_eur": 12.5,
+    "is_estimate": true
+  },
+  {
+    "id": "card-002",
+    "name": "Schattenweber",
+    "set": "Astral-Saga #088/180",
+    "condition": "EX",
+    "quantity": 2,
+    "estimated_value_eur": 55.0,
+    "cost_basis_eur": 46.0,
+    "trend_3m_pct": 6.5,
+    "estimated_profit_eur": 9.0,
+    "is_estimate": true
+  },
+  {
+    "id": "card-003",
+    "name": "Kristall-Golem",
+    "set": "Weitenbruch #112/200",
+    "condition": "GD",
+    "quantity": 3,
+    "estimated_value_eur": 6.2,
+    "cost_basis_eur": 7.0,
+    "trend_3m_pct": -2.1,
+    "estimated_profit_eur": -0.8,
+    "is_estimate": true
+  }
+]

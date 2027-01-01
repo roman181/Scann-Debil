@@ -1,0 +1,24 @@
+{
+  "project": "OpenTCG Scanner",
+  "style_handle": "dark_saas_ui",
+  "locale": "de-DE",
+  "currency": "EUR",
+  "price_disclaimer": "Preise und Bewertungen sind Schätzungen.",
+  "colors": {
+    "background_deep_navy": "#0B1120",
+    "surface_card_navy": "#151E2E",
+    "primary_blue": "#0088CC",
+    "accent_green": "#22C55E",
+    "accent_amber": "#F59E0B"
+  },
+  "typography": {
+    "heading_font": {
+      "family": "Inter",
+      "weight": 700
+    },
+    "body_font": {
+      "family": "Inter",
+      "weight": 400
+    }
+  }
+}

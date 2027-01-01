@@ -1,0 +1,23 @@
+[
+  {
+    "category": "One Piece",
+    "cards_count": 124,
+    "estimated_value_eur": 480.2,
+    "currency": "EUR",
+    "is_estimate": true
+  },
+  {
+    "category": "Yu-Gi-Oh",
+    "cards_count": 168,
+    "estimated_value_eur": 720.9,
+    "currency": "EUR",
+    "is_estimate": true
+  },
+  {
+    "category": "Pokémon",
+    "cards_count": 120,
+    "estimated_value_eur": 639.5,
+    "currency": "EUR",
+    "is_estimate": true
+  }
+]
